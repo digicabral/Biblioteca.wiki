@@ -1,0 +1,1 @@
+Define os atributos de qualidade.
