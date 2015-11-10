@@ -25,8 +25,8 @@ Eu preciso [Realizar um empréstimo de um novo livro]
 Para que eu possa [Garantir que os livros sejam emprestados]  
 **Critérios de aceitação**  
 Critério 1: Para que um livro seja emprestado é necessário que sejam informados: código do livro, matricula do aluno e cpf do funcionário  
-Critério 2: Para que um livro seja emprestado é necessário que seja informado: a data de empréstimo do livro
-Critério 3: Para que um livro seja emprestado é necessário que seja informado: A quantidade de livros já emprestados
+Critério 2: Para que um livro seja emprestado é necessário que seja informado: a data de empréstimo do livro  
+Critério 3: Para que um livro seja emprestado é necessário que seja informado: A quantidade de livros já emprestados  
 
 ### Estória 5 - Consulta ao acervo
 Como um [Gestor da Biblioteca, funcionário da biblioteca e aluno]  
