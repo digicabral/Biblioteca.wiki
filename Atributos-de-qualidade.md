@@ -15,3 +15,5 @@
 **Artefato:** Processamento do sistema  
 **Resposta:** Prevenção da falha  
 **Medida de resposta:** Sistema não cair ou travar (Disponibilidade)  
+  
+**Tática utilizada:** Predictive Model
