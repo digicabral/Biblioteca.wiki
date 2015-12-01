@@ -17,4 +17,4 @@
 **Medida de resposta:** Sistema não cair ou travar (Disponibilidade)  
   
 **Tática utilizada:** Predictive Model  
-A tática foi aplicada na validação do campo CPF, não permitindo que letras sejam gravadas ou CPF'S com menos de 11 dígitos.No campo data de entrega onde não é permitida colocar uma data inválida, e nos botões Localizar Funcionários, Localizar Livros, Localizar Editoras, Localizar Alunos e Localizar empréstimo, não permitindo a busca quando não há dados inseridos.
+A tática foi aplicada na validação do campo CPF, não permitindo que letras sejam gravadas ou CPF'S com menos de 11 dígitos.No campo data de entrega onde não é permitida colocar uma data inválida, e nos botões Localizar Funcionários, Localizar Livros, Localizar Editoras, Localizar Alunos e Localizar empréstimo, não permitindo a busca quando não há dados inseridos. Deste modo estas ações previnem o erro se enquadrando na tática.
