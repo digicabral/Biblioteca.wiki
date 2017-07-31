@@ -1,1 +1,1 @@
-Welcome to the asunifeso_rodrigocabral wiki!
+Welcome to the wiki!
